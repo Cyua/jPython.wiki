@@ -17,6 +17,16 @@ class treeNode{
 }
 ```
 
+### nType节点(string类型)  
+- "NUMBER"
+- "STRING"
+- "LIST"
+- "FUNC"
+- "FOR"
+- "WHILE"
+- "IDENTIFIER"
+- "OPERATOR"
+- "EXPR"
 
 ### BNF
 ```
