@@ -22,6 +22,7 @@ class treeNode{
 - "STRING"
 - "LIST"
 - "FUNC"
+- "FUNC_CALL"
 - "FOR"
 - "WHILE"
 - "IDENTIFIER"
@@ -56,6 +57,13 @@ funcVars.leftChild = var1(or null)
 funcVars.rightChild = funcVar2(or null)
 ...
 ```
+
+```
+node.nType = "FUNC_CALL"
+node.nName = "testFunc"
+node.leftChild = argListNode
+```
+
 
 ```
 node.nType = "FOR"/ "WHILE"
