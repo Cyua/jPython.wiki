@@ -25,8 +25,61 @@ class treeNode{
 - "FOR"
 - "WHILE"
 - "IDENTIFIER"
-- "OPERATOR"
+- "ASSIGN"
 - "EXPR"
+
+### 各节点类型示例(属性为null的省略)
+```
+node.nType = "NUMBER"/"STRING"
+node.nValue = 1/"hahaha"
+```
+
+```
+node.nType = "LIST"
+node.leftChild = var1
+node.rightChild = node2
+
+var1.nType = "NUMBER"/"STRING"/"IDENTIFIER"
+
+node2.leftChild = var2
+node2.rightChild = node3
+
+...
+```
+
+```
+node.nType = "FUNC"
+node.leftChild = funcVars
+node.rightChild = funcBody
+
+funcVars.leftChild = var1(or null)
+funcVars.rightChild = funcVar2(or null)
+...
+```
+
+```
+node.nType = "FOR"/ "WHILE"
+node.leftChild = forCase/ whileCase
+node.rightChild = forBody/ whileBody
+```
+
+```
+node.nType = "IDENTIFIER"
+node.nName = "x"
+```
+
+```
+node.nType = "EXPR"
+node.nName = "+", "-", "*", "/", "<", ">", "==", "<=", ... 
+node.leftChild = leftNode
+node.rightChild = rightNode
+```
+
+```
+node.nType = "ASSIGN"
+node.leftChild = identifier
+node.rightChild = exprNode
+```
 
 ### BNF
 ```
