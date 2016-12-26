@@ -2,6 +2,17 @@
 - 缩进统一为4空格
 - 一行只有一条语句，不使用封号  
 
+### treeNode
+```javascript
+class treeNode{
+    constructor(parent, name, leftChild, rightChild){
+        this.parent = parent;
+        this.name = name;
+        this.leftChild = leftChild;
+        this.rightChild = rightChild;
+    }
+}
+```
 
 
 ### BNF
