@@ -5,9 +5,11 @@
 ### treeNode
 ```javascript
 class treeNode{
-    constructor(parent, name, leftChild, rightChild){
-        this.parent = parent;
-        this.name = name;
+    constructor(parentPtr, nName, nType, nValue, leftChild, rightChild){
+        this.parentPtr = parentPtr;
+        this.nName = nName;
+        this.nType = nType;
+        this.nValue = nValue;
         this.leftChild = leftChild;
         this.rightChild = rightChild;
     }
