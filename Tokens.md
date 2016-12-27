@@ -41,6 +41,7 @@ var ID            = 'ID'
 //signals
 var COLON         = 'COLON'
 var EOF           = 'EOF'
+var INDENT        = 'INDENT'
 /*
 RESERVED_KEYWORDS = {
     'def': Token('def', 'def'),
@@ -63,7 +64,7 @@ var RESERVED_KEYWORDS = new Array('def','break','if','else','elif','for','in','a
 function getNextToken(str){
 	var Token = new Object();
 	if...
-		Token.class = ;
+		Token.category = ;
 		Token.type = ;
 		Token.value = ;
 	return Token
