@@ -18,8 +18,6 @@ var MINUSE        ='MINUSE'
 var MULE          ='MULE'
 var DIVE          ='DIVE'
 var MOLE          ='MOLE'
-var ANDE          ='ANDE'
-var ORE           ='ORE'
 var ASSIGN        = 'ASSIGN'
 //compare
 var GREATER		  = 'GREATER'
