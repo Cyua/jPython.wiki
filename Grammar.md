@@ -85,6 +85,7 @@ node.rightChild = rightNode
 
 ```
 node.nType = "ASSIGN"
+node.nName = "*=", "+=", "-=", "/=", "%=", ...
 node.leftChild = identifier
 node.rightChild = exprNode
 ```
