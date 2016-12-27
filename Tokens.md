@@ -20,7 +20,6 @@ var DIVE          ='DIVE'
 var MOLE          ='MOLE'
 var ANDE          ='ANDE'
 var ORE           ='ORE'
-var NOTE          ='NOTE'
 var ASSIGN        = 'ASSIGN'
 //compare
 var GREATER		  = 'GREATER'
