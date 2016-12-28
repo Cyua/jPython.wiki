@@ -37,7 +37,6 @@ var LRPAREN       = 'LRPAREN'
 var ID            = 'ID'
 //signals
 var COLON         = 'COLON'
-var EOF           = 'EOF'
 var INDENT        = 'INDENT'
 /*
 RESERVED_KEYWORDS = {
