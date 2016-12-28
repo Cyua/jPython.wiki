@@ -31,13 +31,12 @@ var LPAREN        = 'LPAREN'
 var RPAREN        = 'RPAREN'
 var MLPAREN       = 'MLPAREN'
 var MRPAREN       = 'MRPAREN'
-var LLPAREN       = 'LLPAREN'
-var LRPAREN       = 'LRPAREN'
 //identifier
 var ID            = 'IDENTIFIER'
 //signals
 var COLON         = 'COLON'
 var INDENT        = 'INDENT'
+var COMMA        = 'COMMA'
 /*
 RESERVED_KEYWORDS = {
     'def': Token('def', 'def'),
