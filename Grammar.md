@@ -23,8 +23,9 @@ class treeNode{
 - "LIST"
 - "FUNC"
 - "FUNC_CALL"
-- "FOR"
-- "WHILE"
+- "LOOP"
+- "BRANCH"
+- "RESERVED"
 - "IDENTIFIER"
 - "ASSIGN"
 - "EXPR"
@@ -66,9 +67,17 @@ node.leftChild = argListNode
 
 
 ```
-node.nType = "FOR"/ "WHILE"
+node.nType = "LOOP"
+node.nName = "FOR"/"WHILE"
 node.leftChild = forCase/ whileCase
 node.rightChild = forBody/ whileBody
+```
+
+```
+node.nType = "BRANCH"
+node.nName = "IF"/"ELIF"/"ELSE"
+node.leftChild = branchCase
+node.rightChild = branchBody
 ```
 
 ```
@@ -88,6 +97,12 @@ node.nType = "ASSIGN"
 node.nName = "*=", "+=", "-=", "/=", "%=", ...
 node.leftChild = identifier
 node.rightChild = exprNode
+```
+
+```
+node.nType = "RESERVED"
+node.nName = "break", "return", "continue", "print"
+node.leftChild = printBody (其他为null)
 ```
 
 ### BNF
