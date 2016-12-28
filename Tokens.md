@@ -33,8 +33,8 @@ var MLPAREN       = 'MLPAREN'
 var MRPAREN       = 'MRPAREN'
 var LLPAREN       = 'LLPAREN'
 var LRPAREN       = 'LRPAREN'
-//identifer
-var ID            = 'ID'
+//identifier
+var ID            = 'IDENTIFIER'
 //signals
 var COLON         = 'COLON'
 var INDENT        = 'INDENT'
