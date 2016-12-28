@@ -55,7 +55,7 @@ RESERVED_KEYWORDS = {
 }
 */
 //class = 'reserved' type = 'reserved'
-var RESERVED_KEYWORDS = new Array('def','break','if','else','elif','for','in','and','not','continue','while','return');
+var RESERVED_KEYWORDS = new Array('def','break','if','else','elif','for','in','and','not','continue','while','return','print');
 
 function getNextToken(str){
 	var Token = new Object();
