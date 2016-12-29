@@ -136,7 +136,7 @@ node.leftChild = printBody (其他为null)
 <for_stmt>: 'for' <exprlist> 'in' <test> ':' <suite> ['else' ':' <suite>]
 
 
-<test>: <or_test> ['if' <or_test> 'else' <test>]
+<test>: <or_test> 
 <or_test>: <and_test> {'or' <and_test>}
 <and_test>: <not_test> {'and' <not_test>}
 <not_test>: <comparison> | 'not' <not_test> 
