@@ -3,6 +3,7 @@
 //number
 var INTEGER_CONST = 'INTEGER_CONST'
 var REAL_CONST    = 'REAL_CONST'
+var STRING        = ‘STRING'
 //operators
 var PLUS          = 'PLUS'
 var MINUS         = 'MINUS'
