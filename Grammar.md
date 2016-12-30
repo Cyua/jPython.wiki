@@ -162,7 +162,7 @@ node.leftChild = printBody (其他为null)
 <comp_op>: '<'|'>'|'=='|'>='|'<='|'!='|'in'|'not' 'in'
 <expr>: <xor_expr> {'|' <xor_expr>}
 <xor_expr>: <and_expr> {'^' <and_expr>}
-<and_expr>: <arith_expr> {'&' <arith_expr>}
+<and_expr>: <arith_expr> {'&' <arith_expr>}    //位操作省略了，不实现了
 <arith_expr>: <term> {('+'|'-') <term>}
 <term>: <factor> {('*'|'/'|'%') <factor>}
 <factor>: ('+'|'-'|'~') <factor> | <factor1>
