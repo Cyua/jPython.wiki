@@ -87,7 +87,24 @@ node.nName = "x"
 
 ```
 node.nType = "EXPR"
-node.nName = "+", "-", "*", "/", "<", ">", "==", "<=", ... 
+node.nName = [
+  "PLUS",     // +
+  "MINUS",    // -
+  "MUL",      // *
+  "DIV",      // /
+  "MOD",      // %
+  "GREATER",  // >
+  "LESS",     // <
+  "EQUAL",    // ==
+  "GREATERE", // >=
+  "LESSE",    // <=
+  "NOTE",     // !=
+  "AND",      // &&
+  "OR",       // ||
+  "not",      // !
+  "IN",       // in
+  "NOTIN",    // not in
+]
 node.leftChild = leftNode
 node.rightChild = rightNode
 ```
