@@ -165,7 +165,7 @@ node.leftChild = printBody (其他为null)
 <and_expr>: <arith_expr> {'&' <arith_expr>}    //位操作省略了，不实现了
 <arith_expr>: <term> {('+'|'-') <term>}
 <term>: <factor> {('*'|'/'|'%') <factor>}
-<factor>: ('+'|'-'|'~') <factor> | <factor1>
+<factor>: ('+'|'-'|'~') <factor> | <factor1>   //正负号暂时未实现
 <factor1>: <atom> {<trailer>}
 <atom>: ('(' [<testlist_comp>] ')' |
        '[' [<listmaker>] ']' |
