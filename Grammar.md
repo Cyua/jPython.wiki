@@ -75,9 +75,16 @@ node.rightChild = forBody/ whileBody
 
 ```
 node.nType = "BRANCH"
-node.nName = "IF"/"ELIF"/"ELSE"
-node.leftChild = branchCase
-node.rightChild = branchBody
+node.leftChild = ifStmt
+node.rightChild = elseStmt
+
+ifStmt.nType = "IF"
+ifStmt.leftChild = caseNode
+ifStmt.rightChild = bodyNode
+
+elseStmt.nType = "ELSE"
+elseStmt.leftChild = null
+elseStmt.rightChild = bodyNode
 ```
 
 ```
