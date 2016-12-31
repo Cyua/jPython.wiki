@@ -52,11 +52,10 @@ node2.rightChild = node3
 ```
 node.nType = "FUNC"
 node.nName = "exampleFunctionName"
-node.leftChild = funcVars
+node.leftChild = var1 //IDENTIFIER类型
 node.rightChild = funcBody
 
-funcVars.leftChild = var1(or null)
-funcVars.rightChild = funcVar2(or null)
+var1.rightChild = var2 //若没有第二个参数则为null
 ...
 ```
 
