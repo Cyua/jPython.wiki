@@ -51,6 +51,7 @@ node2.rightChild = node3
 
 ```
 node.nType = "FUNC"
+node.nName = "exampleFunctionName"
 node.leftChild = funcVars
 node.rightChild = funcBody
 
