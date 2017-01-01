@@ -39,13 +39,9 @@ node.nValue = 1/"hahaha"
 ```
 node.nType = "LIST"
 node.leftChild = var1
-node.rightChild = node2
 
 var1.nType = "NUMBER"/"STRING"/"IDENTIFIER"
-
-node2.leftChild = var2
-node2.rightChild = node3
-
+var1.leftChild = var2
 ...
 ```
 
