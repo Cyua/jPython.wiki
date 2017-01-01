@@ -126,7 +126,7 @@ node.rightChild = exprNode
 
 ```
 node.nType = "RESERVED"
-node.nName = "break", "return", "continue", "print"
+node.nName = "break", "return", "continue", "print", "true", "false"
 node.leftChild = printBody (其他为null)
 ```
 
