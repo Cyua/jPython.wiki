@@ -90,6 +90,7 @@ elseStmt.rightChild = bodyNode
 ```
 node.nType = "IDENTIFIER"
 node.nName = "x"
+node.nValue = 0   //list index
 ```
 
 ```
